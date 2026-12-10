@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1976D2" />
+  <title>Informativa sulla Privacy — Clarissa</title>
+  <style>
+    :root {
+      --primary: #1976D2;
+      --primary-dark: #1565C0;
+      --primary-soft: #E3F2FD;
+      --bg: #F1F5F9;
+      --surface: #FFFFFF;
+      --text: #0F172A;
+      --text-secondary: #475569;
+      --text-muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 12px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 15px;
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+    }
+
+    .top-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--primary);
+      text-decoration: none;
+      margin-bottom: 16px;
+    }
+    .top-link:hover { text-decoration: underline; }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .updated {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin: 0 0 22px;
+    }
+
+    .summary-box {
+      background: var(--primary-soft);
+      border: 1px solid #BFDBFE;
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 24px;
+      color: var(--primary-dark);
+      font-size: 14px;
+    }
+
+    h2 {
+      font-size: 17px;
+      margin: 24px 0 8px;
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+
+    p { margin: 0 0 12px; color: var(--text-secondary); }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+    }
+
+    li { margin-bottom: 6px; }
+
+    code {
+      background: #F1F5F9;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+      color: var(--text);
+    }
+
+    a { color: var(--primary); }
+
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <a class="top-link" href="./">← Torna all'applicazione Clarissa</a>
+
+    <h1>Informativa sulla Privacy</h1>
+    <p class="updated">Ultimo aggiornamento: 10 dicembre 2026 — Applicazione: <strong>Clarissa (Clari Demo)</strong></p>
+
+    <div class="summary-box">
+      <strong>In sintesi:</strong> Clarissa funziona interamente nel tuo browser e salva i tuoi contenuti <strong>esclusivamente sul tuo Google Drive personale</strong>. Lo sviluppatore non possiede alcun server o database con i tuoi dati operativi: l'unico dato personale trattato dallo sviluppatore è il tuo <strong>indirizzo email</strong>, utilizzato esclusivamente per rilasciare la licenza personale di accesso e fornirti supporto.
+    </div>
+
+    <h2>1. Titolare del trattamento e contatti</h2>
+    <p>
+      Il titolare del trattamento per l'applicazione web <strong>Clarissa</strong> è lo sviluppatore Michele Fabbri, contattabile all'indirizzo email:
+      <a href="mailto:fabbri.michele@gmail.com">fabbri.michele@gmail.com</a>.
+    </p>
+
+    <h2>2. Quali dati raccogliamo e conserviamo</h2>
+    <ul>
+      <li><strong>Indirizzo email:</strong> è l'unico dato personale conservato dallo sviluppatore, esclusivamente per generare e associare il codice licenza personale (<code>license_code</code>) e per comunicazioni di assistenza tecnica richieste dall'utente.</li>
+      <li><strong>Nessun altro dato sui nostri server:</strong> l'app è una pagina statica lato client. Nessun contenuto del tuo Google Sheet (righe, descrizioni, importi, date), nessun file del tuo Google Drive e nessun token OAuth viene mai inviato, letto o archiviato su server dello sviluppatore.</li>
+      <li><strong>Archiviazione locale sul dispositivo:</strong> l'app utilizza la memoria locale del browser (<code>localStorage</code>) esclusivamente per mantenere attiva la tua licenza, l'ID del tuo foglio Google e una cache locale temporanea per velocizzare il caricamento.</li>
+    </ul>
+
+    <h2>3. Utilizzo delle API di Google e permessi richiesti</h2>
+    <p>
+      Quando scegli di collegare il tuo account Google tramite OAuth 2.0, l'applicazione richiede esclusivamente i seguenti permessi minimi (non sensibili):
+    </p>
+    <ul>
+      <li>
+        <code>https://www.googleapis.com/auth/userinfo.email</code>: utilizzato unicamente lato browser per verificare che l'account Google connesso corrisponda all'indirizzo email associato alla tua licenza.
+      </li>
+      <li>
+        <code>https://www.googleapis.com/auth/drive.file</code>: utilizzato unicamente per creare, leggere e aggiornare il <strong>singolo foglio Google</strong> generato dall'applicazione dentro il tuo Google Drive personale. L'applicazione <strong>non può</strong> vedere, leggere, modificare o eliminare alcun altro file presente nel tuo Google Drive.
+      </li>
+    </ul>
+    <p>
+      Tutte le comunicazioni tra l'app e Google Drive / Google Sheets avvengono direttamente dal tuo browser verso le API ufficiali di Google tramite connessione cifrata HTTPS.
+    </p>
+
+    <h2>4. Conformità alla Google API Services User Data Policy (Limited Use)</h2>
+    <p>
+      L'utilizzo e il trasferimento ad altre applicazioni delle informazioni ricevute dalle API di Google da parte di <strong>Clarissa</strong> sono conformi alla
+      <a href="https://developers.google.com/workspace/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>,
+      inclusi i requisiti di <em>Limited Use</em>.
+    </p>
+    <p>
+      <em>
+        Clarissa's use and transfer of information received from Google APIs to any other app will adhere to the
+        <a href="https://developers.google.com/workspace/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>,
+        including the Limited Use requirements.
+      </em>
+    </p>
+
+    <h2>5. Condivisione dei dati con terze parti e pubblicità</h2>
+    <p>
+      Non vendiamo, non cediamo e non condividiamo il tuo indirizzo email o qualsiasi altra informazione con terze parti. L'app non contiene annunci pubblicitari, tracker di profilazione né cookie di marketing. I dati del tuo foglio non vengono mai utilizzati per addestrare modelli di intelligenza artificiale.
+    </p>
+
+    <h2>6. Conservazione, revoca dell'accesso e diritti dell'utente (GDPR)</h2>
+    <ul>
+      <li><strong>Revoca immediata dei permessi Google:</strong> puoi revocare in qualsiasi momento l'accesso dell'app al tuo account Google dalla pagina <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Permessi account Google</a>.</li>
+      <li><strong>Eliminazione dei tuoi dati operativi:</strong> poiché il foglio risiede esclusivamente nel tuo Google Drive, puoi esportarlo o eliminarlo direttamente da Google Drive in qualsiasi momento, e rimuovere i dati locali dal menu laterale dell'app (<em>Rimuovi licenza salvata</em>) o dalle impostazioni del browser.</li>
+      <li><strong>Cancellazione della tua email:</strong> ai sensi del Regolamento UE 2016/679 (GDPR), puoi richiedere in qualsiasi momento l'accesso, la rettifica o la cancellazione del tuo indirizzo email scrivendo a <a href="mailto:fabbri.michele@gmail.com">fabbri.michele@gmail.com</a>.</li>
+    </ul>
+
+    <footer>
+      <span>Clarissa — Web App su Google Sheets</span>
+      <a href="./">Torna all'App</a>
+    </footer>
+  </main>
+</body>
+</html>
